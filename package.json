@@ -1,0 +1,1 @@
+{"name":"digital-literacy-site","private":true,"type":"module","scripts":{"dev":"node scripts/prepare.mjs && astro dev","build":"node scripts/prepare.mjs && astro build","preview":"astro preview","build:offline":"node scripts/prepare.mjs && node scripts/offline.mjs","check":"node scripts/check.mjs"},"dependencies":{"astro":"^5.0.0"},"engines":{"node":">=22.12.0"}}

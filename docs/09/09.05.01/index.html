@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh-CN" class="article-route"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>使用 AI 前哪些敏感信息不能上传 · 电子扫盲站</title><link rel="stylesheet" href="/styles/site.css"><script>try{let p=JSON.parse(localStorage.getItem('literacy-site-v3')||'{}');let t=p.theme||'system';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;let n=Number(p.size)||48;document.documentElement.style.setProperty('--h1',Math.max(42.5,Math.min(56,n))+'px');}catch{}</script></head> <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.2 15.2 4.8 4.8"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M12 3h2l.7 2.4 1.8 1 2.4-.6 2 3.5-1.7 1.8v2.1l1.7 1.8-2 3.5-2.4-.6-1.8 1L14 21h-4l-.7-2.4-1.8-1-2.4.6-2-3.5 1.7-1.8v-2.1L3.1 9l2-3.5 2.4.6 1.8-1L10 3z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9" r="3"/><path d="M6 18a6 6 0 0 1 12 0"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M8 3v6M16 9v6M10 15v6" stroke-width="3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M13 4h7v7m0-7-9 9m8 1v6H4V5h6"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-3-6-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 2zM12 6v15"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 3.5 6v6c0 5 5 8 8.5 10 3.5-2 8.5-5 8.5-10V6z"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3 2 21h20zM12 9v5m0 3v.1"/></symbol>
+<symbol id="i-error" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5V4H4v12h1"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0v5l2 3H3l2-3zM10 21h4"/></symbol>
+</defs></svg>
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<header class="header"><nav class="nav" id="nav" aria-label="主导航"><a class="logo" href="/">扫盲站</a>
+<div class="search-wrap" id="searchWrap" aria-hidden="true" inert><div class="search-input"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="搜索教程与章节…" autocomplete="off" aria-label="全站搜索" aria-controls="results"><button class="icon-btn" id="closeSearch" aria-label="关闭搜索"><svg class="icon"><use href="#i-x"/></svg></button></div><div class="search-results" id="results" aria-live="polite"><p>输入关键词试试，例如「系统」或 Windows。</p></div></div>
+<div class="tools"><button class="icon-btn search-trigger" id="searchBtn" aria-label="搜索" aria-expanded="false" aria-controls="searchWrap"><svg class="icon"><use href="#i-search"/></svg></button>
+<div class="quick" id="quick" aria-hidden="true" inert><div class="quick-inner"><span>小</span><input class="range" id="quickSize" type="range" min="42.5" max="56" step="0.1" value="48" aria-label="阅读字号基准"><span>大</span><button class="icon-btn" id="detailBtn" aria-label="详细设置" aria-expanded="false" aria-controls="settingsPanel"><svg class="icon"><use href="#i-sliders"/></svg></button></div></div>
+<button class="icon-btn" id="settingsBtn" aria-label="设置" aria-expanded="false" aria-controls="settingsPanel"><svg class="icon"><use href="#i-settings"/></svg></button><a class="icon-btn author-icon" href="/author/" aria-label="关于作者" id="authorBtn"><svg class="icon"><use href="#i-user"/></svg></a></div>
+<div class="settings-panel" id="settingsPanel" hidden><div class="panel-head">阅读设置<button class="icon-btn" id="closeSettings" aria-label="关闭设置"><svg class="icon"><use href="#i-x"/></svg></button></div><div class="setting-row"><label for="fontSize">阅读字号</label></div><input class="range" type="range" id="fontSize" min="42.5" max="56" step="0.1" value="48"><div class="range-labels"><span>小</span><span>大</span></div><div class="setting-row" style="margin-bottom:4px">外观主题</div><div class="theme-choices" aria-label="外观主题"><button data-theme-choice="light">浅色</button><button data-theme-choice="dark">深色</button><button data-theme-choice="system">跟随系统</button></div><button class="btn secondary" id="reset" style="width:100%;margin-top:12px">恢复默认设置</button></div>
+</nav></header>
+<main class="reader" id="reader">
+  <div class="content">
+    <div id="page" class="page reading"><article class="text-col"><nav class="crumb" aria-label="面包屑"><a href="/">首页</a><span>›</span><a href="/09/">AI 入门与应用</a><span>›</span><a href="/09/#t-09.05">AI 结果核验与隐私保护</a><span>›</span><span>09.05.01</span></nav><h1>使用 AI 前哪些敏感信息不能上传</h1><p class="caption no-indent">09.05.01 · 适用环境：Windows 10/11 与 Android</p><aside class="callout info"><strong><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>前置知识</strong><p>必需前置：无。建议先了解：<a href="/09/09.04.02/">09.04.02</a>《如何逐项验证 AI 提供的故障排查建议》。这些内容用于补足背景，不要求全部背诵。</p></aside><p>无论是向 AI、论坛还是其他人求助，越详细不等于越安全。账号密码、验证码和某些文件内容一旦泄露，后续风险可能远大于最初的技术问题。</p><section class="article-section" id="s-1" data-title="一、优先保护的信息"><h2>一、优先保护的信息</h2><ul><li>密码、一次性验证码、恢复码、私钥、访问令牌、Cookie 会话凭据：可能直接用于身份验证或访问账号。</li><li>身份证件、银行卡、地址、联系方式、私人聊天和工作资料：可能涉及隐私或现实安全。</li><li>带私人参数的分享链接、内部网络地址或未公开项目文档：看起来只是普通文字，也可能含访问权限或敏感内容。</li></ul></section><section class="article-section" id="s-2" data-title="二、上传之前的五步检查"><h2>二、上传之前的五步检查</h2><ol class="steps"><li><span class="step-n">1</span>先问自己“解决这个问题是否真的需要上传原文件？”如果只需说明后缀和报错，尽量不用原始内容。</li><li><span class="step-n">2</span>打开截图或文件，查找姓名、账号、令牌、地址、二维码及隐藏在页面边角的通知。</li><li><span class="step-n">3</span>使用本地工具裁剪或以不透明实色遮挡；不要依赖看似模糊、但可恢复的效果。</li><li><span class="step-n">4</span>新建一个脱敏副本，不要覆盖重要原件；再重新打开副本逐页或逐帧检查。</li><li><span class="step-n">5</span>必要时将文件内容简化成不含敏感信息的最小复现样例。</li><li><span class="step-n">6</span>查看目标服务的资料处理规则、分享范围和隐私设置，只在能接受的条件下上传。</li></ol></section><section class="article-section" id="s-3" data-title="三、常见误解"><h2>三、常见误解</h2><ul><li>“我把密码最后四位遮住就安全了？” 不一定，其他部分、账号标识和上下文也可能造成风险。</li><li>“上传之后删除聊天就肯定没人能看到？” 不能这样保证；数据处理与保留取决于服务规则。</li><li>“只是一个二维码，不算个人信息？” 某些二维码可包含登录或支付等敏感信息。</li></ul></section><section class="article-section" id="s-4" data-title="四、小结"><h2>四、小结</h2><p>原则是最小必要披露：只提供排查必须的信息，能用抽象描述就不公开原始私人资料。</p><aside class="callout info"><strong><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>接下来可以学习</strong><p>建议继续学习：<a href="/09/09.05.02/">09.05.02</a>《AI 提供的链接、软件版本和命令为什么要核实》。</p></aside></section><nav class="prevnext"><a href="/09/09.04.02/"><small>‹ 上一篇</small><strong>如何逐项验证 AI 提供的故障排查建议</strong></a><a href="/09/09.05.02/"><small>下一篇 ›</small><strong>AI 提供的链接、软件版本和命令为什么要核实</strong></a></nav></article></div>
+    <footer class="footer">
+      <div class="footer-row">
+        <span>© STELLA_磬壑 · 电子扫盲站</span>
+        <a href="/author/">关于作者</a>
+      </div>
+    </footer>
+  </div>
+</main>
+<aside class="spy" id="spy" aria-label="本文目录" hidden><div class="toc" id="toc" inert aria-hidden="true"><div class="toc-title">本文目录</div><nav class="toc-scroll" id="tocList" aria-label="章节列表"></nav></div><div class="caps" id="caps" aria-label="章节指示器"></div></aside>
+<dialog id="announcement" aria-labelledby="announcementTitle"><div class="dialog-head"><span id="announcementTitle"><svg class="icon"><use href="#i-bell"/></svg>网站公告</span><button class="icon-btn" id="noticeClose" aria-label="关闭公告"><svg class="icon"><use href="#i-x"/></svg></button></div><div id="announcementBody" class="dialog-body"></div><div class="dialog-foot"><button class="btn" id="noticeOkay">我知道了</button></div></dialog>
+<script type="module" src="/scripts/main.js"></script></body> </html>

@@ -1,0 +1,9 @@
+---
+import {body,bootstrap} from '../lib/shell.mjs';
+const {r}=Astro.props;
+---
+<!doctype html>
+<html lang="zh-CN" class={r.article?'article-route':''}>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{r.title} · 电子扫盲站</title><link rel="stylesheet" href="/styles/site.css"/><script is:inline set:html={bootstrap}></script></head>
+<body><Fragment set:html={body(r)}/><script is:inline type="module" src="/scripts/main.js"></script></body>
+</html>

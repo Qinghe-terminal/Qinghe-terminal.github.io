@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';import {routes} from '../lib/pages.mjs';
+export function getStaticPaths(){return routes.filter(r=>r.path).map(r=>({params:{path:r.path},props:{r}}));}
+const {r}=Astro.props;
+---
+<Base r={r}/>

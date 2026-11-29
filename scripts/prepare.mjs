@@ -1,0 +1,1 @@
+import {writeFileSync} from 'node:fs';import {searchRecords} from '../src/lib/content.mjs';const records=searchRecords();writeFileSync(new URL('../public/search-index.json',import.meta.url),JSON.stringify(records));console.log(`搜索索引：${records.length} 条`);

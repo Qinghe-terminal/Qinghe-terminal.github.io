@@ -1,0 +1,2 @@
+@media(max-width:420px){.narrow{--pad:16px}.narrow .category-grid{gap:8px}.narrow .category{padding:12px}.narrow .prevnext{gap:8px}.narrow .prevnext a{padding:10px}.narrow .profile{padding:24px 12px}.narrow .logo{font-size:17px}.narrow .reading h1{overflow-wrap:anywhere}.narrow .content{padding-left:16px}.narrow.article-route .content{padding-right:42px}}
+@keyframes sheet-in{from{transform:translateY(100%)}to{transform:translateY(0)}}.narrow .settings-panel:not([hidden]){animation:sheet-in var(--duration) var(--ease)}
